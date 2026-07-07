@@ -1,0 +1,31 @@
+# Models (large files, downloaded at runtime)
+models/
+
+# Output files (transcripts, reports, minutes)
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
+doc/录音20260706102851.wav
